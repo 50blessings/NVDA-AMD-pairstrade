@@ -15,5 +15,3 @@ Regresses log NVDA on log AMD, trades the spread's 60-day z-score (enter at ±2,
 3. Run:
 
        python pairs_trading.py
-
-Your `.env` is gitignored and stays on your machine.
